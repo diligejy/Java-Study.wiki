@@ -6,7 +6,7 @@
 
 > 여기는 인용문입니다
 
-'''
+```
 package com.test;
 
 public class Main {
@@ -15,4 +15,4 @@ public class Main {
 		
 	}
 }
-'''
+```
